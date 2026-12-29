@@ -75,7 +75,7 @@ export default function Careers() {
             and we'll keep your details on file for upcoming projects.
           </p>
           <a
-            href="mailto:contact@hireprogrammer.co.uk?subject=Developer%20Application"
+            href="mailto:careers@hireprogrammer.co.uk?subject=Developer%20Application"
             className="inline-flex items-center gap-2 px-6 py-3 rounded-full font-semibold text-sm transition-all duration-300 hover:scale-105"
             style={{ background: GOLD, color: "#ffffff" }}
           >
@@ -144,12 +144,12 @@ export default function Careers() {
             you're looking for. We'll respond within 2 business days.
           </p>
           <a
-            href="mailto:contact@hireprogrammer.co.uk?subject=Developer%20Application"
+            href="mailto:careers@hireprogrammer.co.uk?subject=Developer%20Application"
             className="inline-flex items-center gap-2 px-8 py-3.5 rounded-full font-bold text-sm transition-all duration-300 hover:scale-105 hover:shadow-[0_0_28px_rgba(124,58,237,0.4)]"
             style={{ background: GOLD, color: "#ffffff" }}
           >
             <Mail className="w-4 h-4" />
-            contact@hireprogrammer.co.uk
+            careers@hireprogrammer.co.uk
           </a>
         </motion.div>
 
